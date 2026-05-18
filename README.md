@@ -5,12 +5,12 @@
 ## 界面预览
 
 ```
- task-tui │ work.backend                                        [+子项目]
+ task-tui │ work.backend [+子项目]
 ┌─ 项目 ───────────────┐┌─ 任务 ──────────────────────────────┐┌─ 详情 ──────────────┐
-│ ▼ personal  3p ░░░░░ ││ ● 4 待办  ✔ 2 完成  ⚠ 1 逾期       ││ 修复登录 bug        │
+│ ▼ personal  3p ░░░░░ ││ ● 4 待办  ✔ 2 完成  ⚠ 1 逾期        ││ 修复登录 bug        │
 │   ▶ health  1p █░░░░ ││                                     ││                     │
 │ ▼ work      7p ██░░░ ││ ○ 修复登录 bug           OVERDUE    ││ 状态     pending    │
-│   ▼ backend 4p ██░░░ ││   ╰─ ○ 编写单元测试        8.2     ││ 项目     work.ba... │
+│   ▼ backend 4p ██░░░ ││   ╰─ ○ 编写单元测试        8.2      ││ 项目     work.ba... │
 │     api     2p █████ ││ ○ 重构认证模块              5.1     ││ 紧迫度   15.20      │
 │     auth    2p ██░░░ ││ ○ 更新 API 文档             2.3     ││ 截止     2026-05-20 │
 │   ▶ frontend 3p █░░░░││ ✔ 搭建 CI 流水线                    ││                     │
@@ -31,7 +31,7 @@
 
 ## 环境要求
 
-- Rust 1.75+（推荐通过 [rustup](https://rustup.rs) 安装）
+- Rust
 - Taskwarrior 3.x，数据目录位于 `~/.local/share/task/` 或 `~/.task/`
 
 ## 安装
@@ -47,6 +47,8 @@ cp target/release/task-tui ~/.local/bin/
 ```
 
 ## 快捷键
+
+以下键位基于 Colemak 布局
 
 | 按键 | 操作 |
 |------|------|
